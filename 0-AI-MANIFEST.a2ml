@@ -42,7 +42,7 @@ items = [
   "No C++ anywhere (banned estate-wide; Rust/SPARK is the alternative)",
   "No Electron anywhere (estate JS runtime is Bun first)",
   "No Python (banned estate-wide 2026-01-03)",
-  "JS deps via package.json + bun.lock only (Bun first)",
+  "JS deps via package.json + bun.lock only (Bun first); after any fallback runtime use, regenerate bun.lock with bun",
   "No monolithic engine directory (engine-agnostic design)",
   "Every physics/chemistry constant cites CODATA / NIST / IUPAC",
 ]

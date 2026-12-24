@@ -56,9 +56,11 @@ MAINTENANCE-CHECKLIST.a2ml, or SOFTWARE-DEVELOPMENT-APPROACH.a2ml in the reposit
 | Banned              | Use Instead        |
 |---------------------|--------------------|
 | TypeScript          | AffineScript       |
-| Node.js / yarn      | Bun first; Deno, pnpm, npm as fallbacks |
+| Node.js / yarn      | Bun first; Deno, pnpm as fallbacks (no npm here; see note) |
 | Go                  | Rust               |
 | Python              | Julia / Rust       |
+
+Note: the estate default (owner ruling L1) is Bun > Deno > pnpm > npm, with npm as last resort. This repository omits npm from its chain because it bans Node.js, which npm requires.
 
 ## Container Standard
 
