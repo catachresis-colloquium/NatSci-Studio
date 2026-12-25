@@ -32,3 +32,23 @@ jobs:
         run: bash tests/workflows/k9_typecheck_test.sh
       - name: Evaluate session contracts
         run: bash scripts/validate-session-contracts.sh
+  lint:
+    name: Lint (Prettier)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install verified Bun 1.4.5
+        run: |
+          curl --proto '=https' --proto-redir '=https' --fail --silent --show-error --location \
+            https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-linux-x64.zip \
+            --output "$RUNNER_TEMP/bun.zip"
+          echo "94559b3b528995a49452f9f2404cec74f2efd7d06e0a000a8cd214b02c3666eb  $RUNNER_TEMP/bun.zip" | sha256sum --check --strict
+          unzip -q "$RUNNER_TEMP/bun.zip" -d "$RUNNER_TEMP"
+          ln -s bun "$RUNNER_TEMP/bun-linux-x64/bunx"
+          echo "$RUNNER_TEMP/bun-linux-x64" >> "$GITHUB_PATH"
+      # Keep in step with [tasks.lint] in mise.toml.
+      - name: Run the lint task
+        run: bun install --frozen-lockfile && bunx --no-install --bun prettier --check .
