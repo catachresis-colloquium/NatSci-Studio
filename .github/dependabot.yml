@@ -57,13 +57,7 @@ updates:
         patterns:
           - "*"
 
-  # Node.js/npm
-  - package-ecosystem: "npm"
-    directory: "/"
-    multi-ecosystem-group: "js-locks"
-    patterns: ["*"]
-
-  # Bun (bun.lock): in the js-locks group with npm, so one PR moves package.json and bun.lock together
+  # Bun (bun.lock): the repo has no npm/yarn/pnpm lockfile, so Bun is the only JS ecosystem; its updater moves package.json and bun.lock together
   - package-ecosystem: "bun"
     directory: "/"
     multi-ecosystem-group: "js-locks"
