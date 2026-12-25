@@ -8,7 +8,7 @@
 name: Dogfood Gate
 on:
   pull_request:
-    branches: ['**']
+    branches: ["**"]
   push:
     branches: [main, master]
 permissions:

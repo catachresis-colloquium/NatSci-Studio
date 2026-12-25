@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MPL-2.0
-// Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
+# Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 # Pre-commit hooks for hyperpolymath RSR repos.
 # Install: pip install pre-commit && pre-commit install
 # Run manually: pre-commit run --all-files
@@ -17,7 +17,7 @@ repos:
       - id: check-merge-conflict
       - id: detect-private-key
       - id: check-added-large-files
-        args: ['--maxkb=1024']
+        args: ["--maxkb=1024"]
 
   # --- A2ML manifest validation ---
   - repo: https://github.com/hyperpolymath/a2ml-pre-commit
@@ -46,6 +46,6 @@ repos:
       - id: editorconfig-checker
         exclude: '(\.git|node_modules|target|_build|deps|\.deno|external_corpora|\.lake)/'
 
-  # --- Secret detection ---
+    # --- Secret detection ---
     rev: v8.24.3
     hooks:

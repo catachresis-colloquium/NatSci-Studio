@@ -22,9 +22,9 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - '.github/labels.json'
+      - ".github/labels.json"
   schedule:
-    - cron: "23 4 1 * *"   # monthly drift repair
+    - cron: "23 4 1 * *" # monthly drift repair
 
 permissions:
   issues: write

@@ -2,6 +2,7 @@
 SPDX-License-Identifier: CC-BY-SA-4.0
 Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 -->
+
 # Security Policy
 
 We take security seriously. We appreciate your efforts to responsibly disclose vulnerabilities and will make every effort to acknowledge your contributions.
@@ -42,10 +43,9 @@ This method ensures:
 
 If you cannot use GitHub Security Advisories, you may email us directly:
 
-| | |
-|---|---|
+|           |                           |
+| --------- | ------------------------- |
 | **Email** | jonathan.jewell@gmail.com |
-
 
 > **⚠️ Important:** Do not report security vulnerabilities through public GitHub issues, pull requests, discussions, or social media.
 
@@ -75,39 +75,50 @@ A good vulnerability report helps us understand and reproduce the issue quickly.
 
 ```markdown
 ## Summary
+
 [One-sentence description of the vulnerability]
 
 ## Vulnerability Type
+
 [e.g., SQL Injection, XSS, SSRF, Path Traversal, etc.]
 
 ## Affected Component
+
 [File path, function name, API endpoint, etc.]
 
 ## Affected Versions
+
 [Version range or specific commits]
 
 ## Severity Assessment
+
 - CVSS 3.1 Score: [X.X]
 - CVSS Vector: [CVSS:3.1/AV:X/AC:X/PR:X/UI:X/S:X/C:X/I:X/A:X]
 
 ## Description
+
 [Detailed technical description]
 
 ## Steps to Reproduce
+
 1. [First step]
 2. [Second step]
 3. [...]
 
 ## Proof of Concept
+
 [Code, curl commands, screenshots, etc.]
 
 ## Impact
+
 [What can an attacker achieve?]
 
 ## Suggested Remediation
+
 [Optional: your ideas for fixing]
 
 ## References
+
 [Links to related issues, CVEs, research]
 ```
 
@@ -117,13 +128,13 @@ A good vulnerability report helps us understand and reproduce the issue quickly.
 
 We commit to the following response times:
 
-| Stage | Timeframe | Description |
-|-------|-----------|-------------|
-| **Initial Response** | 48 hours | We acknowledge receipt and confirm we're investigating |
-| **Triage** | 7 days | We assess severity, confirm the vulnerability, and estimate timeline |
-| **Status Update** | Every 7 days | Regular updates on remediation progress |
-| **Resolution** | 90 days | Target for fix development and release (complex issues may take longer) |
-| **Disclosure** | 90 days | Public disclosure after fix is available (coordinated with you) |
+| Stage                | Timeframe    | Description                                                             |
+| -------------------- | ------------ | ----------------------------------------------------------------------- |
+| **Initial Response** | 48 hours     | We acknowledge receipt and confirm we're investigating                  |
+| **Triage**           | 7 days       | We assess severity, confirm the vulnerability, and estimate timeline    |
+| **Status Update**    | Every 7 days | Regular updates on remediation progress                                 |
+| **Resolution**       | 90 days      | Target for fix development and release (complex issues may take longer) |
+| **Disclosure**       | 90 days      | Public disclosure after fix is available (coordinated with you)         |
 
 > **Note:** These are targets, not guarantees. Complex vulnerabilities may require more time. We'll communicate openly about any delays.
 
@@ -301,22 +312,22 @@ To stay informed about security updates:
 
 ### Update Policy
 
-| Severity | Response |
-|----------|----------|
-| **Critical/High** | Patch release as soon as fix is ready |
-| **Medium** | Included in next scheduled release (or earlier) |
-| **Low** | Included in next scheduled release |
+| Severity          | Response                                        |
+| ----------------- | ----------------------------------------------- |
+| **Critical/High** | Patch release as soon as fix is ready           |
+| **Medium**        | Included in next scheduled release (or earlier) |
+| **Low**           | Included in next scheduled release              |
 
 ### Supported Versions
 
 <!-- Adjust this table to match your actual version support policy -->
 
-| Version | Supported | Notes |
-|---------|-----------|-------|
-| `main` branch | ✅ Yes | Latest development |
-| Latest release | ✅ Yes | Current stable |
-| Previous minor release | ✅ Yes | Security fixes backported |
-| Older versions | ❌ No | Please upgrade |
+| Version                | Supported | Notes                     |
+| ---------------------- | --------- | ------------------------- |
+| `main` branch          | ✅ Yes    | Latest development        |
+| Latest release         | ✅ Yes    | Current stable            |
+| Previous minor release | ✅ Yes    | Security fixes backported |
+| Older versions         | ❌ No     | Please upgrade            |
 
 ---
 
@@ -354,11 +365,11 @@ When using natsci-studio, we recommend:
 
 ## Contact
 
-| Purpose | Contact |
-|---------|---------|
-| **Security issues** | [Report via GitHub](https://github.com/hyperpolymath/natsci-studio/security/advisories/new) or jonathan.jewell@gmail.com |
-| **General questions** | [GitHub Discussions](https://github.com/hyperpolymath/natsci-studio/discussions) |
-| **Other enquiries** | See [README](README.md) for contact information |
+| Purpose               | Contact                                                                                                                  |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| **Security issues**   | [Report via GitHub](https://github.com/hyperpolymath/natsci-studio/security/advisories/new) or jonathan.jewell@gmail.com |
+| **General questions** | [GitHub Discussions](https://github.com/hyperpolymath/natsci-studio/discussions)                                         |
+| **Other enquiries**   | See [README](README.md) for contact information                                                                          |
 
 ---
 
@@ -372,7 +383,7 @@ This security policy may be updated from time to time. Significant changes will 
 
 ---
 
-*Thank you for helping keep natsci-studio and its users safe.* 🛡️
+_Thank you for helping keep natsci-studio and its users safe._ 🛡️
 
 ---
 
