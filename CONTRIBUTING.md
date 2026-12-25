@@ -1,4 +1,5 @@
 <!-- SPDX-License-Identifier: MPL-2.0 -->
+
 # Contributing
 
 1. Fork the repository
@@ -15,7 +16,7 @@ unsigned pushes. Estate policy:
 [SIGNING-POLICY](https://github.com/hyperpolymath/standards/blob/main/docs/SIGNING-POLICY.adoc).
 
 - **People and interactive agents** sign with an SSH key registered on GitHub
-  as a *signing* key (`gpg.format=ssh`, `user.signingkey=<key>.pub`,
+  as a _signing_ key (`gpg.format=ssh`, `user.signingkey=<key>.pub`,
   `commit.gpgsign=true`). The committer email must be verified on that account.
 - **Apps, bots and workflows** never `git push` local commits. They write
   through the API (`createCommitOnBranch` or the estate `signed-push` action)

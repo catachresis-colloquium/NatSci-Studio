@@ -2,9 +2,10 @@
 SPDX-License-Identifier: CC-BY-SA-4.0
 Copyright (c) Jonathan D.A. Jewell <j.d.a.jewell@open.ac.uk>
 -->
+
 # Code of Conduct
 
-<!-- 
+<!--
 ============================================================================
 TEMPLATE INSTRUCTIONS (delete this block before publishing)
 ============================================================================
@@ -41,6 +42,7 @@ We recognise that a thriving open source community requires **psychological safe
 The following behaviours contribute to a positive environment:
 
 **Communication**
+
 - Using welcoming and inclusive language
 - Being respectful of differing viewpoints and experiences
 - Giving and gracefully accepting constructive feedback
@@ -48,6 +50,7 @@ The following behaviours contribute to a positive environment:
 - Communicating clearly and patiently, especially with newcomers
 
 **Collaboration**
+
 - Focusing on what is best for the community
 - Showing empathy and kindness toward other community members
 - Being collaborative rather than competitive
@@ -55,6 +58,7 @@ The following behaviours contribute to a positive environment:
 - Celebrating others' contributions and successes
 
 **Professionalism**
+
 - Accepting responsibility and apologising to those affected by our mistakes
 - Learning from the experience and avoiding repetition
 - Respecting others' time and attention
@@ -62,6 +66,7 @@ The following behaviours contribute to a positive environment:
 - Following project guidelines and conventions
 
 **Accessibility**
+
 - Using plain language and avoiding unnecessary jargon
 - Providing alt text for images and transcripts for audio/video
 - Being patient with those using assistive technologies
@@ -73,6 +78,7 @@ The following behaviours contribute to a positive environment:
 The following behaviours are considered harassment and are unacceptable:
 
 **Harassment**
+
 - The use of sexualised language or imagery, and sexual attention or advances of any kind
 - Trolling, insulting or derogatory comments, and personal or political attacks
 - Public or private harassment
@@ -81,12 +87,14 @@ The following behaviours are considered harassment and are unacceptable:
 - Sustained disruption of talks, events, or online discussions
 
 **Discrimination**
+
 - Discriminatory jokes and language
 - Posting or threatening to post others' personally identifying information ("doxing")
 - Advocating for, or encouraging, any of the above behaviour
 - Microaggressions — subtle, often unintentional, discriminatory comments or actions
 
 **Professional Misconduct**
+
 - Publishing others' private information without explicit permission
 - Misrepresenting affiliation or contributions
 - Plagiarism or claiming credit for others' work
@@ -109,6 +117,7 @@ Some situations require judgement. When uncertain:
 This Code of Conduct applies within all community spaces, including:
 
 **Online Spaces**
+
 - Repository discussions, issues, and pull/merge requests
 - Project chat channels (Matrix, Discord, Slack, IRC)
 - Mailing lists and forums
@@ -116,6 +125,7 @@ This Code of Conduct applies within all community spaces, including:
 - Video calls and virtual meetings
 
 **In-Person Spaces**
+
 - Conferences, meetups, and events
 - Workshops and training sessions
 - Any gathering where you represent the project
@@ -138,11 +148,11 @@ If you experience or witness unacceptable behaviour, or have any other concerns,
 
 **How to Report**
 
-| Method | Details | Best For |
-|--------|---------|----------|
-| **Email** | {{CONDUCT_EMAIL}} | Detailed reports, sensitive matters |
-| **Private Message** | Contact any maintainer directly | Quick questions, minor issues |
-| **Anonymous Form** | [Link to form if available] | When you need anonymity |
+| Method              | Details                         | Best For                            |
+| ------------------- | ------------------------------- | ----------------------------------- |
+| **Email**           | {{CONDUCT_EMAIL}}               | Detailed reports, sensitive matters |
+| **Private Message** | Contact any maintainer directly | Quick questions, minor issues       |
+| **Anonymous Form**  | [Link to form if available]     | When you need anonymity             |
 
 **What to Include**
 
@@ -221,12 +231,12 @@ The {{CONDUCT_TEAM}} will follow these guidelines in determining consequences:
 
 For contributors with elevated access (Perimeter 2 or 1):
 
-| Level | Additional Consequence |
-|-------|----------------------|
-| Correction | Noted in contributor record |
-| Warning | Access privileges may be temporarily reduced |
+| Level         | Additional Consequence                         |
+| ------------- | ---------------------------------------------- |
+| Correction    | Noted in contributor record                    |
+| Warning       | Access privileges may be temporarily reduced   |
 | Temporary Ban | Access reduced to Perimeter 3 for ban duration |
-| Permanent Ban | All access revoked |
+| Permanent Ban | All access revoked                             |
 
 ---
 
@@ -260,6 +270,7 @@ If you believe an enforcement decision was made in error:
 We are committed to supporting those who report violations:
 
 **We Will**
+
 - Believe and take all reports seriously
 - Respect your privacy and confidentiality preferences
 - Keep you informed of progress (if you wish)
@@ -267,6 +278,7 @@ We are committed to supporting those who report violations:
 - Provide resources if you need support
 
 **We Will Not**
+
 - Require you to confront the person directly
 - Dismiss reports without investigation
 - Reveal your identity without consent
@@ -280,17 +292,20 @@ We are committed to supporting those who report violations:
 Beyond enforcement, we actively work to prevent issues:
 
 **Onboarding**
+
 - All contributors are expected to read this Code of Conduct
 - Perimeter 2 applicants must confirm they've read and understood it
 - Maintainers receive additional training on enforcement
 
 **Culture**
+
 - We model the behaviour we expect
 - We intervene early when we see potential issues
 - We thank people for positive contributions
 - We create opportunities for diverse voices
 
 **Review**
+
 - This Code of Conduct is reviewed annually
 - Community feedback is welcomed
 - Changes are communicated clearly

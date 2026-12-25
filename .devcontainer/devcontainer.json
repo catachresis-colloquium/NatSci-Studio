@@ -57,9 +57,7 @@
       }
     },
     "codespaces": {
-      "openFiles": [
-        "README.adoc"
-      ]
+      "openFiles": ["README.adoc"]
     }
   },
 

@@ -32,4 +32,3 @@ jobs:
         run: bash tests/workflows/k9_typecheck_test.sh
       - name: Evaluate session contracts
         run: bash scripts/validate-session-contracts.sh
-
